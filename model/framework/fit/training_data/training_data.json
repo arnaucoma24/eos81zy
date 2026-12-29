@@ -4,7 +4,7 @@
   "task": "Annotation",
   "subtask": "Activity prediction",
   "status": "extracted",
-  "caveat": "The 8 outputs are pools of many small ChEMBL assays and overlap: 498 compounds are in more than one pool and 130 have opposite labels in different pools. 136 inactives of dose_response_5 and _6 were added from other pools to balance the classes; they are measured, not decoys.",
+  "caveat": "The 8 outputs are pools of many small ChEMBL assays and overlap: 621 compounds are in more than one pool and 131 have opposite labels in different pools. 136 inactives of dose_response_5 and _6 were added from other pools to balance the classes; they are measured, not decoys.",
   "licence_note": "The measurements and structures come from ChEMBL 36. Ersilia curated, pooled and binarised them.",
   "label_origin": "measured",
   "negatives": "measured",
